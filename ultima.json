@@ -1,0 +1,8 @@
+{
+ "version": "1.0.1",
+ "archivo": "MonitorPC-1.0.1.zip",
+ "sha256": "6dfa4ec583713bb396cda382248e454108df2ce469e29c800d0acc2067624f7b",
+ "tamano": 6894522,
+ "notas": "Corrige los avisos de Claude que sacaban del juego y deja de tocar la Focusrite",
+ "fecha": "2026-12-01"
+}
